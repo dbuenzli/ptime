@@ -18,6 +18,7 @@ package "clock" (
   plugin(byte) = "ptime_clock.cma"
   plugin(native) = "ptime_clock.cmxs"
   jsoo_runtime = "runtime.js"
+  wasmoo_runtime = "runtime.wat"
   exists_if = "ptime_clock.cma ptime_clock.cmxa"
 
   package "os" (
